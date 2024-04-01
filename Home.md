@@ -46,6 +46,7 @@ Python 版本查询： Python3 -V
 进入官网 https://my.telegram.org/
 ![image](https://github.com/ByteWarlord/PagerMaid-Pyro/assets/156203171/da36ed10-24d7-48a4-b01b-c668224384d5)
 ![image](https://github.com/ByteWarlord/PagerMaid-Pyro/assets/156203171/e71f0c2c-340a-4545-98a8-28c0d76c2025)
+![image](https://github.com/ByteWarlord/PagerMaid-Pyro/assets/156203171/fb5af6c4-326b-4c76-83bd-12b423256474)
 
 ## 修改配置文件
 

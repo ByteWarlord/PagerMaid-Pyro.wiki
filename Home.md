@@ -31,10 +31,8 @@ Python 版本查询： Python3 -V
 `git clone https://github.com/TeamPGM/PagerMaid-Pyro.git papyro1 && cd papyro1`
 ## 安装软件包
 更新 apt 包
-
-`sudo apt update && sudo apt upgrade -y
-sudo apt install python3-pip python3-venv imagemagick libwebp-dev neofetch libzbar-dev libxml2-dev libxslt-dev tesseract-ocr tesseract-ocr-all -y`
-
+`sudo apt update && sudo apt upgrade -y`
+`sudo apt install python3-pip python3-venv imagemagick libwebp-dev neofetch libzbar-dev libxml2-dev libxslt-dev tesseract-ocr tesseract-ocr-all -y`
 启用虚拟环境 
 `python3 -m venv venv` `source venv/bin/activate`
 
